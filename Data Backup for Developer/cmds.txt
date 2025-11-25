@@ -1,0 +1,3 @@
+ssh natasha@ststor01
+sudo tar -czf /tmp/anita.tar.gz -C /data anita
+sudo mv /tmp/anita.tar.gz /home/
