@@ -1,0 +1,4 @@
+ssh banner@stapp03
+sudo yum install -y selinux-policy selinux-policy-targeted
+sudo sed -i 's/^SELINUX=.*/SELINUX=disabled/' /etc/selinux/config
+grep SELINUX= /etc/selinux/config
