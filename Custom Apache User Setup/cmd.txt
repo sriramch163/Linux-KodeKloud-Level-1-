@@ -1,0 +1,4 @@
+ssh steve@stapp02
+sudo useradd -u 1338 -d /var/www/ravi -m ravi
+id ravi
+ls -ld /var/www/ravi
