@@ -1,0 +1,4 @@
+cd tmp; ls
+cd ~
+scp /tmp/nautilus.txt.gpg steve@stapp02:/home/appdata
+Am3ric@ 
