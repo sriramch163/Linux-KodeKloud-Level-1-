@@ -1,0 +1,3 @@
+ssh banner@stapp03
+sudo timedatectl set-timezone Africa/Addis_Ababa 
+timedatectl
