@@ -1,0 +1,4 @@
+ssh steve@stapp02
+Am3ric@ 
+echo james | sudo tee /etc/cron.allow
+echo rod | sudo tee /etc/cron.deny 
