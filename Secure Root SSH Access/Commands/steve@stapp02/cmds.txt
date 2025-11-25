@@ -1,0 +1,6 @@
+ssh steve@stapp02
+sudo -i
+sudo vi /etc/ssh/sshd_config
+PermitRootLogin no
+sudo systemctl restart sshd
+
