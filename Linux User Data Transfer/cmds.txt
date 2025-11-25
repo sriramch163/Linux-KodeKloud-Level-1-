@@ -1,0 +1,3 @@
+ssh steve@stapp02
+sudo find /home/usersdata -type f -user kareem -exec cp --parents {} /news \;
+
