@@ -1,0 +1,2 @@
+ssh banner@stapp03
+sudo chmod 777 /tmp/xfusioncorp.sh
