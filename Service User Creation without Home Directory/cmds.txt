@@ -1,0 +1,5 @@
+ssh tony@stapp01
+# password: Ir0nM@n
+sudo useradd -M siva
+sudo grep siva /etc/passwd
+ls -ld /home/siva
