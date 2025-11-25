@@ -1,0 +1,5 @@
+ssh clint@stbkp01
+H@wk3y3 
+sudo -i
+H@wk3y3 
+sed -i 's/String/Architecture/g' /root/nautilus.xml
