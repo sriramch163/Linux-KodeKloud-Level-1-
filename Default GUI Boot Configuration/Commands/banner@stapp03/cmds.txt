@@ -1,0 +1,3 @@
+ssh banner@stapp03
+BigGr33n
+sudo systemctl set-default graphical.target
