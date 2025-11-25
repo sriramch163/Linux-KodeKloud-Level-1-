@@ -1,0 +1,9 @@
+ssh banner@stapp03
+# password: BigGr33n
+sudo -i
+mkdir -p /opt/stark
+useradd -u 1642 -d /opt/stark -m stark
+groupadd nautilus_sftp_users
+usermod -aG nautilus_sftp_users stark
+id stark
+ls -ld /opt/stark

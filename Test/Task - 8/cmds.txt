@@ -1,0 +1,7 @@
+ssh banner@stapp03
+# password: BigGr33n
+sudo -i
+yum install httpd -y
+systemctl start httpd
+systemctl status httpd
+systemctl enable httpd

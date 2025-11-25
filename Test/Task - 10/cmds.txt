@@ -1,0 +1,6 @@
+ssh natasha@ststor01
+# password: Bl@kW
+sudo -i
+vi /etc/security/limits.conf
+nfsuser soft nproc 1025
+nfsuser hard nproc 2027

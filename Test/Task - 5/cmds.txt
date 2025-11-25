@@ -1,0 +1,5 @@
+ssh banner@stapp03
+# password: BigGr33n
+sudo -i
+echo "Welcome to the KKE labs!" > /var/www/html/index.html
+cat /var/www/html/index.html

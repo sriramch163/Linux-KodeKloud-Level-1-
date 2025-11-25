@@ -1,0 +1,7 @@
+ssh banner@stapp03
+# password: BigGr33n
+sudo -i
+setfacl -m u:virat:0 /etc/resolv.conf
+setfacl -m u:vivek:r-- /etc/resolv.conf
+setfacl -m g:devops:rw- /etc/resolv.conf
+getfacl /etc/resolv.conf

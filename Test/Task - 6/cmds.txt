@@ -1,0 +1,7 @@
+ssh natasha@ststor01
+# password: Bl@kW
+sudo -i
+pwd
+sudo tar -cvf logs.tar /var/log/
+sudo tar -czvf logs.tar.gz /var/log/
+ls -l /home/natasha

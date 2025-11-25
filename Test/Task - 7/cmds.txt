@@ -1,0 +1,6 @@
+ssh banner@stapp03
+# password: BigGr33n
+sudo -i
+grep -v "software" /home/BSD.txt > /home/BSD_DELETE.txt
+sed 's/\band\b/is/g' /home/BSD.txt > /home/BSD_REPLACE.txt
+wc -l /home/BSD.txt /home/BSD_DELETE.txt /home/BSD_REPLACE.txt

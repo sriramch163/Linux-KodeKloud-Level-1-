@@ -1,0 +1,4 @@
+ssh steve@stapp02   # password: Am3ric@
+sudo -i
+crontab -e
+*/5 * * * * echo hello > /tmp/cron_text

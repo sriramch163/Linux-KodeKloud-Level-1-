@@ -1,0 +1,4 @@
+ssh banner@stapp03   # password: BigGr33n
+sudo -i
+crontab -e
+*/5 * * * * echo hello > /tmp/cron_text

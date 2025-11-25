@@ -1,0 +1,5 @@
+ssh banner@stapp03
+# password: BigGr33n
+sudo -i
+vi /etc/security/limits.conf
+@developers hard maxlogins 5
