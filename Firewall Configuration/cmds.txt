@@ -1,0 +1,4 @@
+ssh clint@stbkp01
+sudo firewall-cmd --permanent --zone=public --add-port=6300/tcp 
+sudo firewall-cmd --reload
+sudo firewall-cmd --zone=public --list-ports
