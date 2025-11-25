@@ -1,0 +1,4 @@
+ssh steve@stapp02
+# password: Am3ric@
+sudo useradd -s /sbin/nologin mark
+sudo grep mark /etc/passwd
