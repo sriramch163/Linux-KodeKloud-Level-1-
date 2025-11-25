@@ -1,0 +1,5 @@
+ssh steve@stapp02
+sudo chown root:root /etc/hosts
+sudo chmod 644 /etc/hosts
+sudo setfacl -m u:rose:0 /etc/hosts
+sudo setfacl -m u:garrett:r /etc/hosts
