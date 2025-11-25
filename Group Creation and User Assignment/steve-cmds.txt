@@ -1,0 +1,6 @@
+ssh steve@stapp02
+# password: Am3ric@
+sudo groupadd nautilus_noc
+id stark || sudo useradd stark
+sudo usermod -aG nautilus_noc stark
+

@@ -1,0 +1,6 @@
+ssh banner@stapp03
+# password: BigGr33n
+sudo groupadd nautilus_noc
+id stark || sudo useradd stark
+sudo usermod -aG nautilus_noc stark
+
