@@ -1,0 +1,4 @@
+ssh natasha@ststor01
+echo "nfsuser soft nproc 1024" | sudo tee -a /etc/security/limits.conf
+echo "nfsuser hard nproc 2027" | sudo tee -a /etc/security/limits.conf
+
